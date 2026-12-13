@@ -1,0 +1,12 @@
+Local verification 2026-12-13
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 Diagonal.lean
+Exit status 0
+SHA256 (Diagonal.lean) fbc5c00f02521d8a92da10c62ac5252b41e1e76a186060d5192c2ea9c71adc37
+
+'C2.omitted_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C2.even_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C2.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C2.exact_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C2.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
