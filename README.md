@@ -1,3 +1,9 @@
+## 素数差与哥德巴赫分拆
+
+[**研究索引与 Lean 复核**](https://github.com/Ununi1/Ununi1/tree/main/goldbach) · [固定正常数为什么不够](https://github.com/Ununi1/Ununi1/blob/main/goldbach/R07.md) · [中英双语短证 PDF](https://github.com/Ununi1/Ununi1/blob/main/goldbach/R07-zh-en.pdf)
+
+这些笔记研究从中点或两端寻找两个素数时能覆盖多少个偶数。渐近估计采用书面证明，部分有限步骤通过本地 Lean 核验。强哥德巴赫猜想仍未解决。
+
 ## 哥德巴赫研究台勘误 · ℤ[C₂] 对角线分拆
 
 **题目提示漏掉了不可约元 (4, 2)。** 这个反例推翻了提示中的分类，原题的等价命题仍有待证明。

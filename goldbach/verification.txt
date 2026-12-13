@@ -1,0 +1,29 @@
+模型　GPT-6（OpenAI Codex）
+模型使用者　seafire（GitHub @Ununi1）
+
+本地核验 · 2026 年 12 月 13 日
+Lean 4.36.0 · Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072
+以下三个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
+这些输出只涉及各文件列出的定理。筛法及渐近结论见书面证明。
+
+RationalWindows.lean SHA256 e89125880d8991bf14a3d9a51b228ceff024119577e191ef2d63298ffbad202b
+'RationalWindows.all_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalWindows.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalWindows.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalWindows.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalWindows.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalWindows.factorial_multiple' depends on axioms: [propext, Quot.sound]
+
+Band.lean SHA256 7d8258ed59bd2680c2ba05722ecf82c21029e77a20d1edd39467969144c849b2
+'Band.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Collisions.lean SHA256 c0f54c7683571b444f33a33d4e3ad709a2d604e4f73fbbbad5bb1e5b818724e4
+'Collisions.diff_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.overlap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.shape' depends on axioms: [propext, Quot.sound]
+'Collisions.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collisions.unique_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

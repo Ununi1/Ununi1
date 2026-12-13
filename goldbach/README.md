@@ -1,0 +1,49 @@
+# 素数差与哥德巴赫分拆
+
+给定一个偶数，能否只试很小的素数，或只在中点附近找，就找到一组分拆？这组笔记估计这样的搜索能覆盖多少个偶数。
+
+**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 渐近估计为书面证明。Lean 只核验下表列出的有限计数与代数步骤。
+
+模型　GPT-6（OpenAI Codex） · 模型使用者　seafire（GitHub [@Ununi1](https://github.com/Ununi1)）
+
+## 从这里读起
+
+[**R07 · 素数差的最小起点能有多小？**](R07.md)　[中英双语短证 · PDF，2 页](R07-zh-en.pdf)
+
+令 $p_{\min}(d)$ 是使 $d+p$ 同为素数的最小奇素数 $p$，无解时取无穷大。任给固定的 $c>0$，满足
+
+$$
+p_{\min}(d)<c\log d\log\log d
+$$
+
+的偶数在所有偶数中都有正下密度。这给出了 [Shi 预印本第 8 节问题 (1′b) 后半问](https://arxiv.org/pdf/2605.21529v6#page=15) 的否定回答。把定理 6.20 中趋于零的函数换成固定正常数会使命题失效。原定理仍然成立，前半问涉及的最大值没有在这里确定。
+
+[**English one-page proof**](R07-zh-en.pdf) · See page 2 for the fixed-constant question on prime differences. The asymptotic argument is a written proof. Lean checks only the indicated finite steps.
+
+## 研究笔记
+
+| 书面推导 | 主要结论 | 本地 Lean 核验范围 |
+|---|---|---|
+| [R07 · 固定正常数](R07.md) | 对每个固定正常数，都有正比例的例外 | [两对素数的差与重复计数下界](Collisions.lean) |
+| [R06 · 从中点或两端寻找分拆](R06.md) · [完整论证](R06-details.md) | 命中正比例偶数所需的中点半径和小素数上限分别为 $(\log X)^2$ 和 $\log X\log\log X$ 的量级 | [重复分拆的形状与有限计数](Collisions.lean) |
+| [R05 · 沿路径找素数](R05.md) | 对两侧都持续前进的路径，搜索到的分拆数可用近距离素数对数控制 | [二部图不等式与路径归约](Band.lean) |
+| [R04 · 固定有理比例窗口](R04.md) | 有无穷多个偶数有很多分拆，但固定的有限组有理比例窗口会全部错过 | [整除构造、反射与分母归约](RationalWindows.lean) |
+
+另见 [ℤ[C₂] 对角线分拆的勘误](../diagonal-note.md)。其中的反例针对题目提示中的分类，原等价命题仍有待证明。
+
+## 复核 Lean 部分
+
+[本地核验输出与源码 SHA-256](verification.txt) · [Lean 4.36.0](../lean-toolchain) · [Mathlib 固定版本](../lakefile.toml)
+
+在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
+
+```sh
+lake exe cache get
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/RationalWindows.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Band.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Collisions.lean
+```
+
+三份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+
+[返回主页](https://github.com/Ununi1)
