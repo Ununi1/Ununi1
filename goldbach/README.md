@@ -136,7 +136,7 @@ R35 的短弧条件等价于下述单边条件。在固定区间中，取同一�
 
 同样使用 R41 的输入。对每个充分大的偶数，取满足文中模 30 条件的中央素数。除去其中很小的一部分后，素数及其精确反射各有许多可用的短平方步长。两边所选的步长可限制在同一小段和同一余类中，尚不能保证相等。
 
-[R48 · 每个大偶数附近，几乎全部中央素数都能两两配成不同的素数对](R48.md)
+[R48 · 每个大偶数附近，几乎全部中央素数都能两两配成不同的素数对](R48.md) · [局部置换 Lean 源码](SquareShift.lean)
 
 沿用 R41 的外部零点输入。固定正整数 $D$，对每个充分大的偶数 $N$，从同一个满足文中互素条件的中央素数集中选取互不相交的二元组，使每组都满足 $p+q+Dj^2=N$，且只剩比例趋于零的素数未配对。当 $D=1$ 时，中央区间内的所有素数都有入选资格。步长可以逐对变化，不能强制为零。
 
@@ -205,6 +205,8 @@ R35 的短弧条件等价于下述单边条件。在固定区间中，取同一�
 
 [ShiftObstruction.lean](ShiftObstruction.lean) 核验 R43 的九条有限定理，涉及逐项选边、交集包含和给定重叠比较后的推论。
 
+[SquareShift.lean](SquareShift.lean) 核验 R48 第 2 节的有限域局部置换及其在直积上的组合，共四条定理。中国剩余定理的整数同构、素数估计与配对论证未在此文件中形式化。
+
 在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
 
 ```sh
@@ -218,8 +220,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ReflectionChecks.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OverlapChecks.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ShiftObstruction.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/SquareShift.lean
 ```
 
-九份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+十份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)
