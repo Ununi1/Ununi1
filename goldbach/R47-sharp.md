@@ -11,7 +11,7 @@
 对偶数 $M$ 记
 
 ```math
-G(M)=\#\{(p,q)\in\mathbb P^2:p+q=M\},\qquad
+G(M)=\#\{(p,q)\in\mathrm{Primes}^2:p+q=M\},\qquad
  \Delta(M)=\prod_{\substack{\ell\mid M\\\ell\gt 2}}
  \frac{\ell-1}{\ell-2},
 ```
@@ -99,7 +99,7 @@ W(a)=\prod_{\substack{\ell\mid a\\\ell\gt 2}}(1+C/\ell)\qquad(a\ne0)
 
 ## 3　零频附近给出的反向约束
 
-设 $\mathcal P$ 满足 (2)，在 $J=[X,2X]$ 上写 $b=g_{\mathbb P}-g_{\mathcal P}$。由两次 (2)， $b$ 在零频附近的归一化二次积分为 $O(L^{-1/2})$。设此段中删去的素数数目为 $D_X$。因 $b\ge0$，在 $|\alpha|\le1/(12X)$ 上有
+设 $\mathcal P$ 满足 (2)，在 $J=[X,2X]$ 上写 $b=g_{\mathrm{Primes}}-g_{\mathcal P}$。由两次 (2)， $b$ 在零频附近的归一化二次积分为 $O(L^{-1/2})$。设此段中删去的素数数目为 $D_X$。因 $b\ge0$，在 $|\alpha|\le1/(12X)$ 上有
 
 ```math
 |\widehat b(\alpha)|\ge\Re\widehat b(\alpha)\ge LD_X/2 .
@@ -108,7 +108,7 @@ W(a)=\prod_{\substack{\ell\mid a\\\ell\gt 2}}(1+C/\ell)\qquad(a\ne0)
 这段在所取短弧内，故 $(LD_X/X)^2\ll L^{-1/2}$。按二倍段求和至 $\sqrt X$，更小的数直接计数，得到
 
 ```math
-\#\{p\le2X:p\in\mathbb P\setminus\mathcal P\}\ll X/L^{5/4}. \qquad (6)
+\#\{p\le2X:p\in\mathrm{Primes}\setminus\mathcal P\}\ll X/L^{5/4}. \qquad (6)
 ```
 
 对 $M\in\mathcal E\cap[X,2X]$，记 $U_M$ 为被删且 $M-p$ 为素数的所有素数 $p$。每个有序表示至少一端被删，故
