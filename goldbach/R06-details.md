@@ -30,7 +30,7 @@ $$
 
 $$
 \ll \frac{Y}{(\log Y)^j}
-     \prod_{\ell\mid\prod_{i<k}\lvert h_i-h_k\rvert}
+     \prod_{\ell\mid\prod_{i\lt k}\lvert h_i-h_k\rvert}
          (1-1/\ell)^{-4}.
 $$
 
@@ -62,7 +62,7 @@ $$
 四移位上界筛和至多两种先后顺序给出
 
 $$
-D\ll\frac{X}{L^4}\sum_{0<2a<d\le2B}
+D\ll\frac{X}{L^4}\sum_{0\lt 2a\lt d\le2B}
 W(a)W(d)W(d-a)W(d-2a)\ll XB^2/L^4.
 $$
 
