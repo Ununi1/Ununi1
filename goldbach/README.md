@@ -40,6 +40,10 @@ $$
 
 这组书面证明采用文中所列的解析数论结果和近期预印本，未经 Lean 全文核验。
 
+[**R15 · 同一偶数两侧的小素数命中次数与计数阶**](R15.md)
+
+固定 $C\gt 0$，在 $p\le C\log X\log\log X$ 的素数中，可以预先指定 $N-p$ 和 $N+p$ 各有多少次为素数。两侧的次数均为固定非负整数时，每种组合在充分大的 $(X,2X]$ 中都占正比例。正文还估计了把所有见证限制在较小区间内的计数阶，第 6 节结合 [R11](R11.md) 讨论平衡分拆。R15 为书面证明，未作 Lean 形式化。
+
 ## 短区间中的素数
 
 - [R10 · 小加数的二阶矩与短区间素数分布](R10.md)　平台要求的二阶矩上界，等价于每个固定奇平方自由模数下各既约余类的短区间素数计数几乎处处符合预期。原上界仍待证明。
@@ -85,6 +89,8 @@ $$
 
 [本地核验输出与源码 SHA-256](verification.txt) · [Lean 4.36.0](../lean-toolchain) · [Mathlib 固定版本](../lakefile.toml)
 
+[WindowChecks.lean](WindowChecks.lean) 仅核验 R12 至 R14 中的有限步骤，涉及支撑集大小、四次矩不等式、余类排除和双向命中的重复计数。它含九条定理，其中七条显式打印公理依赖。筛权的渐近公式、素数分布和 R15 均不在核验范围内。
+
 在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
 
 ```sh
@@ -94,8 +100,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Collisions.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OddCells.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Gaussian.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/WindowChecks.lean
 ```
 
-五份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+六份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)

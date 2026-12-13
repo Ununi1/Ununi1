@@ -4,7 +4,7 @@
 本地核验 · 2026 年 12 月 13 日
 Lean 4.36.0 · Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072
-以下五个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
+以下六个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
 这些输出只涉及各文件列出的定理。筛法及渐近结论见书面证明。
 
 RationalWindows.lean SHA256 e89125880d8991bf14a3d9a51b228ceff024119577e191ef2d63298ffbad202b
@@ -46,3 +46,14 @@ Gaussian.lean SHA256 fe2107e24c1ad9bc1f11d3697f9d581897b956391fafa61134899267691
 'GaussianEdge.endpoint_of_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GaussianResidue.bounded_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GaussianEdge.digits_of_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WindowChecks.lean SHA256 7b53530d9cf410269a7302b7e730dcf71e1eade6c8b64f624e61234181519c10
+'WindowChecks.support_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowChecks.union_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowChecks.fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowChecks.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowChecks.covered_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowChecks.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowChecks.joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WindowChecks.lean 只涉及 R12 至 R14 中的有限步骤。此文件含九条定理，其中七条显式打印公理依赖。未形式化筛法、渐近估计或 R15。
