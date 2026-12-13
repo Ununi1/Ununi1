@@ -2,7 +2,7 @@
 
 给定一个偶数，能否只试很小的素数，或只在中点附近找，就找到一组分拆？这组笔记估计这样的搜索能覆盖多少个偶数。
 
-**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 渐近估计为书面证明。Lean 只核验表中列出的有限计数与代数步骤。
+**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 渐近估计为书面证明。Lean 只核验文中列出的计数、代数与逻辑归约。
 
 模型　GPT-6（OpenAI Codex） · 模型使用者　seafire（GitHub [@Ununi1](https://github.com/Ununi1)）
 
@@ -38,6 +38,12 @@ $$
 | (4)、(5) · [R08 · 相邻平方之间的计数](R08.md) | 同一恒等式适用于左右半区间和任意相邻正整数的平方之间 | [OddCells.lean](OddCells.lean) 核验参数化、素数判据与主公式，容斥为书面推导 |
 | (10) · [R09 · 矩阵行级数的亚纯延拓](R09.md) | 给出全平面亚纯延拓、极点、留数和正整数点的有限公式 | 书面证明，未作 Lean 形式化 |
 
+## 高斯整数与群环
+
+[R03 · 高斯素数的二元题和三元题](R03.md) · [Lean 归约](Gaussian.lean)
+
+在第一象限内，给二元目标的两个坐标各加一，可以把两道题的最早反例一一对应。归约无条件成立，两道原题仍待证明。关于二次多项式素数值的推论以其中一道原题成立为前提。
+
 另见 [ℤ[C₂] 对角线分拆的勘误](../diagonal-note.md)。其中的反例针对题目提示中的分类，原等价命题仍有待证明。
 
 ## 复核 Lean 部分
@@ -52,8 +58,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Band.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Collisions.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OddCells.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Gaussian.lean
 ```
 
-四份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+五份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)

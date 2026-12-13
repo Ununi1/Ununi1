@@ -4,7 +4,7 @@
 本地核验 · 2026 年 12 月 13 日
 Lean 4.36.0 · Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072
-以下四个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
+以下五个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
 这些输出只涉及各文件列出的定理。筛法及渐近结论见书面证明。
 
 RationalWindows.lean SHA256 e89125880d8991bf14a3d9a51b228ceff024119577e191ef2d63298ffbad202b
@@ -34,3 +34,15 @@ OddCells.lean SHA256 49374d20b2d0998ec721e2bb5029c2fcd80569344aa8f18ac1e2d69a6ae
 'OddCells.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddCells.all_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddCells.half_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gaussian.lean SHA256 fe2107e24c1ad9bc1f11d3697f9d581897b956391fafa611348992676916efbe
+'GaussianBridge.ternary_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBridge.triple_shift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBridge.ternary_below_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBridge.first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianEdge.norm_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianEdge.edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianEdge.endpoint_of_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianEdge.endpoint_of_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianResidue.bounded_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianEdge.digits_of_either' depends on axioms: [propext, Classical.choice, Quot.sound]
