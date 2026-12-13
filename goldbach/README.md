@@ -54,6 +54,7 @@ $$
 - [R23 · 给合数加权后，分拆判据的比例可以逼近九分之八](R23.md)　在一类独立非负筛权中，足以推出素数分拆的比例能从上方任意逼近 $8/9$。换权会改变待证下界，尚未证明实际配对能达到所需比例。第 6 节另给出带符号线性权的等式，误差可节省任意固定次对数幂。
 - [R24 · 两端可以联合加权，九分之八的界限仍然成立](R24.md)　对文中所有相容合数模式上非负的二元权，按指定基准换算，零表示对应比例的下确界仍为 $8/9$。只在实际配对上非负的权不在这一结论的保证范围内。
 - [R30 · 恰在平方根截断，分离素数与偶数个不同素因子的补数](R30.md)　对每个充分大的偶数 $N$，给素数 $p$ 的补数 $N-p$ 赋带符号的权。由逐点公式，只需再限制有偶数个不同素因子的合数所贡献的加权总量，就能推出中央区间的素数分拆下界。所需上界仍待证明。
+- [R36 · 平方根双端截断与偶数个不同素因子的合数配对](R36.md)　对每个充分大的偶数和中央区域的任意子区间，两端都只取有偶数个不同素因子的合数，按文中的带符号权求和，得到相应素数分拆数乘 $(\log N)^2$，误差为 $O(N/(\log N)^{0.01})$。这没有给出所需的正下界。研究稿经同一模型分工交叉审阅，尚未经外部同行评审或全文形式验证。
 
 ## 素数偏移和配对统计的局限
 
@@ -152,6 +153,8 @@ R28 证明平台的两侧计数问题与逐项任意选边的总量问题等价�
 
 [ReflectionChecks.lean](ReflectionChecks.lean) 核验 R20 的两条有限反射恒等式和 95% 判据中的常数推论。五条定理中有三条打印公理依赖。解析界和所需的逐点下界是该推论的假设。
 
+[OverlapChecks.lean](OverlapChecks.lean) 核验 R33、R35 中五个有限步骤，涉及局部因子的比较、误差界与步长计数。它没有核验素数分布估计或 R35 的短弧条件。
+
 在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
 
 ```sh
@@ -163,8 +166,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Gaussian.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/WindowChecks.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ReflectionChecks.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OverlapChecks.lean
 ```
 
-七份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+八份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)
