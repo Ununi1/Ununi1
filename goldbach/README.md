@@ -20,6 +20,18 @@ $$
 
 [**English one-page proof**](R07-zh-en.pdf) · See page 2 for the fixed-constant question on prime differences. The asymptotic argument is a written proof. Lean checks only the indicated finite steps.
 
+## 严格余类覆盖
+
+[**R13 · 每个奇素数只选一个余类，能覆盖多远**](R13.md)
+
+对任意固定的 $A\gt 0$ 和所有充分大的 $x$，每个奇素数 $\ell\le x$ 各选一个非零余类，能同时覆盖所有奇素数 $q\le Ax\log x$ 的正负两种取值。由此得到
+
+$$
+\frac{Z(x)}{x\log x}\longrightarrow+\infty.
+$$
+
+这给出 [Math Discoveries 猜想 6(3) 前半问](https://mathdiscoveries.org/static/papers/goldbach-residue-coverings/2026-12-06-v5/goldbach-residue-coverings-2026-12-06-v5-paper.pdf#page=7) 的肯定答案。后半问提出的更强增长率仍待证明。这是独立书面推导，未作 Lean 全文核验，也不主张首创。
+
 ## 短区间中的素数
 
 - [R10 · 小加数的二阶矩与短区间素数分布](R10.md)　平台要求的二阶矩上界，等价于每个固定奇平方自由模数下各既约余类的短区间素数计数几乎处处符合预期。原上界仍待证明。
