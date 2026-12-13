@@ -108,6 +108,8 @@ $$
 
 [WindowChecks.lean](WindowChecks.lean) 仅核验 R12 至 R14 中的有限步骤，涉及支撑集大小、四次矩不等式、余类排除和双向命中的重复计数。它含九条定理，其中七条显式打印公理依赖。筛权的渐近公式、素数分布和 R15 均不在核验范围内。
 
+[ReflectionChecks.lean](ReflectionChecks.lean) 核验 R20 的两条有限反射恒等式和 95% 判据中的常数推论。五条定理中有三条打印公理依赖。解析界和所需的逐点下界是该推论的假设。
+
 在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
 
 ```sh
@@ -118,8 +120,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OddCells.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Gaussian.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/WindowChecks.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ReflectionChecks.lean
 ```
 
-六份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+七份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)

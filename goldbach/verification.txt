@@ -4,7 +4,7 @@
 本地核验 · 2026 年 12 月 13 日
 Lean 4.36.0 · Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072
-以下六个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
+以下七个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
 这些输出只涉及各文件列出的定理。筛法及渐近结论见书面证明。
 
 RationalWindows.lean SHA256 e89125880d8991bf14a3d9a51b228ceff024119577e191ef2d63298ffbad202b
@@ -57,3 +57,10 @@ WindowChecks.lean SHA256 7b53530d9cf410269a7302b7e730dcf71e1eade6c8b64f624e61234
 'WindowChecks.joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 WindowChecks.lean 只涉及 R12 至 R14 中的有限步骤。此文件含九条定理，其中七条显式打印公理依赖。未形式化筛法、渐近估计或 R15。
+
+ReflectionChecks.lean SHA256 f722531216352ac6ae523520e24b437c9ec54af2cd1ef9cf0c8d9ca5de6d2267
+'ReflectionChecks.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionChecks.two_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionChecks.ninetyFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReflectionChecks.lean 核验 R20 两条有限反射恒等式及带假设的 95% 常数蕴含。文件含五条定理，三条打印公理依赖。解析界和逐点 95% 下界均未证明。
