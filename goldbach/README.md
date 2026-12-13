@@ -108,6 +108,18 @@ R35 的短弧条件等价于下述单边条件。在固定区间中，取同一�
 
 **引用外部定理的推论。** 采用已有公开 Lean 核验记录的 Dirichlet $L$ 函数零点定理，可推出 R35 的短弧条件，因而对几乎所有偶数取得固定下界及重叠系数 2。这里仍使用 GRH 所断言的零点位置，未自行证明或绕开 GRH。外部核验仅覆盖输入定理。后续解析推导是书面证明，仍可能有例外，尚未达到平台的逐点要求。
 
+[R41 · 短平方偏移的三种平均有显式局部主项](R41.md)
+
+引用 R40 所用的外部 Dirichlet 零点定理，给出同点交集总数和两种乘积总数的局部主项。误差绝对值对目标和的平均按对数的负幂衰减，仍不能控制预先指定的偶数。
+
+[R42 · 允许零密度例外时的最佳重叠系数](R42.md) · [有理数核验程序](R42-check.py)
+
+沿用 R41 的输入，最佳系数为文中的无穷乘积 $`C_*`$，满足 $`1.0965\lt C_*\lt 1.10`$。系数取到端点时结论仍对几乎所有偶数成立。每个更小的固定系数都会在正比例的偶数上失效。这没有解决逐个偶数的比较问题。
+
+[R43 · 一个无中央分拆的偶数迫使怎样的选边](R43.md) · [Lean 源码](ShiftObstruction.lean)
+
+若给定重叠比较，在有限步长集中只要有同一步长的两侧均非空，就有中央素数分拆。若没有中央分拆，每个步长至少有一侧为空。这里未证明重叠比较本身，也未证明存在这样的步长。
+
 ## 同一窗口内的素数和与素数差
 
 [R14 · 四种情形总表](R14.md) · [附证 A · 两侧同时命中](R14-both.md) · [附证 B · 只在指定一侧命中一次](R14-single.md)
@@ -171,6 +183,8 @@ R35 的短弧条件等价于下述单边条件。在固定区间中，取同一�
 
 [OverlapChecks.lean](OverlapChecks.lean) 核验 R33、R35 中五个有限步骤，涉及局部因子的比较、误差界与步长计数。它没有核验素数分布估计或 R35 的短弧条件。
 
+[ShiftObstruction.lean](ShiftObstruction.lean) 核验 R43 的九条有限定理，涉及逐项选边、交集包含和给定重叠比较后的推论。
+
 在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
 
 ```sh
@@ -183,8 +197,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/WindowChecks.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ReflectionChecks.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OverlapChecks.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ShiftObstruction.lean
 ```
 
-八份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+九份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)
