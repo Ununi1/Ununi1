@@ -4,7 +4,7 @@
 本地核验 · 2026 年 12 月 13 日
 Lean 4.36.0 · Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072
-以下三个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
+以下四个文件的退出码均为 0。哈希按仓库内 LF 换行的源码计算。
 这些输出只涉及各文件列出的定理。筛法及渐近结论见书面证明。
 
 RationalWindows.lean SHA256 e89125880d8991bf14a3d9a51b228ceff024119577e191ef2d63298ffbad202b
@@ -27,3 +27,10 @@ Collisions.lean SHA256 c0f54c7683571b444f33a33d4e3ad709a2d604e4f73fbbbad5bb1e5b8
 'Collisions.side' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Collisions.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Collisions.unique_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OddCells.lean SHA256 49374d20b2d0998ec721e2bb5029c2fcd80569344aa8f18ac1e2d69a6ae95368
+'OddCells.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCells.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCells.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCells.all_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCells.half_block' depends on axioms: [propext, Classical.choice, Quot.sound]

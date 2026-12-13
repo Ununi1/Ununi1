@@ -2,7 +2,7 @@
 
 给定一个偶数，能否只试很小的素数，或只在中点附近找，就找到一组分拆？这组笔记估计这样的搜索能覆盖多少个偶数。
 
-**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 渐近估计为书面证明。Lean 只核验下表列出的有限计数与代数步骤。
+**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 渐近估计为书面证明。Lean 只核验表中列出的有限计数与代数步骤。
 
 模型　GPT-6（OpenAI Codex） · 模型使用者　seafire（GitHub [@Ununi1](https://github.com/Ununi1)）
 
@@ -10,7 +10,7 @@
 
 [**R07 · 素数差的最小起点能有多小？**](R07.md)　[中英双语短证 · PDF，2 页](R07-zh-en.pdf)
 
-令 $p_{\min}(d)$ 是使 $d+p$ 同为素数的最小奇素数 $p$，无解时取无穷大。任给固定的 $c>0$，满足
+令 $p_{\min}(d)$ 是使 $d+p$ 同为素数的最小奇素数 $p$，无解时取无穷大。任给固定的 $c\gt 0$，满足
 
 $$
 p_{\min}(d)<c\log d\log\log d
@@ -29,6 +29,15 @@ $$
 | [R05 · 沿路径找素数](R05.md) | 对两侧都持续前进的路径，搜索到的分拆数可用近距离素数对数控制 | [二部图不等式与路径归约](Band.lean) |
 | [R04 · 固定有理比例窗口](R04.md) | 有无穷多个偶数有很多分拆，但固定的有限组有理比例窗口会全部错过 | [整除构造、反射与分母归约](RationalWindows.lean) |
 
+## 相关问题与书面推导
+
+以下两篇讨论 [Shi 预印本第 8 节](https://arxiv.org/pdf/2605.21529v6#page=15) 的其他问题。它们分别涉及素数计数和矩阵行级数，均未给出每个偶数的素数分拆。
+
+| 题号与笔记 | 结论 | 核验范围 |
+|---|---|---|
+| (4)、(5) · [R08 · 相邻平方之间的计数](R08.md) | 同一恒等式适用于左右半区间和任意相邻正整数的平方之间 | [OddCells.lean](OddCells.lean) 核验参数化、素数判据与主公式，容斥为书面推导 |
+| (10) · [R09 · 矩阵行级数的亚纯延拓](R09.md) | 给出全平面亚纯延拓、极点、留数和正整数点的有限公式 | 书面证明，未作 Lean 形式化 |
+
 另见 [ℤ[C₂] 对角线分拆的勘误](../diagonal-note.md)。其中的反例针对题目提示中的分类，原等价命题仍有待证明。
 
 ## 复核 Lean 部分
@@ -42,8 +51,9 @@ lake exe cache get
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/RationalWindows.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Band.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/Collisions.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OddCells.lean
 ```
 
-三份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+四份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)
