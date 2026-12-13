@@ -20,6 +20,13 @@ $$
 
 [**English one-page proof**](R07-zh-en.pdf) · See page 2 for the fixed-constant question on prime differences. The asymptotic argument is a written proof. Lean checks only the indicated finite steps.
 
+## 短区间中的素数
+
+- [R10 · 小加数的二阶矩与短区间素数分布](R10.md)　平台要求的二阶矩上界，等价于每个固定奇平方自由模数下各既约余类的短区间素数计数几乎处处符合预期。原上界仍待证明。
+- [R11 · 素数反对角线上的短区间分拆](R11.md)　对几乎所有素数 $v$，估计 $v+3$ 在中点附近的非平凡分拆数，并允许给较小素数加同余限制。这是已知定理的推论，未覆盖每个 $v$。
+
+两篇均为书面证明，引用的解析数论结果未作 Lean 核验。
+
 ## 研究笔记
 
 | 书面推导 | 主要结论 | 本地 Lean 核验范围 |
