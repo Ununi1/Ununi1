@@ -140,6 +140,16 @@ R35 的短弧条件等价于下述单边条件。在固定区间中，取同一�
 
 沿用 R41 的外部零点输入。固定正整数 $D$，对每个充分大的偶数 $N$，从同一个满足文中互素条件的中央素数集中选取互不相交的二元组，使每组都满足 $p+q+Dj^2=N$，且只剩比例趋于零的素数未配对。当 $D=1$ 时，中央区间内的所有素数都有入选资格。步长可以逐对变化，不能强制为零。
 
+## 指定轮模与素数交换
+
+[R49 · 固定轮模的短倍数列](R49.md) · [R52 · 正负两向同时命中的一次与平方倍数列](R52.md)
+
+沿用 R40 核对的 Dirichlet 零点定理。对每个充分大的偶数 $N$ 和指定的偶整数 $2\le W\le N^{1/12}$，R49 在 $O(\log^2 N)$ 步内，分别给出许多有足够多素数分拆的 $N+jW$ 与 $N-jW$。两边的步数可以不同。R52 把模数范围扩大到 $N^{1-\eta}$，其中 $0\lt\eta\lt 1$ 固定。加长步数区间后，正负两端可在同一批步数上同时得到渐近式，亦可改走平方倍数。指定的第一步仍可能例外。
+
+[R50 · 反射筛与本原特征](R50.md) · [有限恒等式 Lean 源码](ReflectionSieve.lean) · [R51 · 清零交换的扩充](R51.md)
+
+删去一些素数并补入合数后，原来的分拆能否全部消失？R50 无需零点假设。在规定的特征和误差内，原先满足常规下界的每个目标都能保留几乎全部分拆。R51 沿用 R40 的零点输入，证明若存在一组通过**更大模数范围**检验的清零交换，就能另造一组超出原题容量上界的等量交换。它没有证明该初始交换存在。两篇均列出了与公开讨论的关系。
+
 ## 同一窗口内的素数和与素数差
 
 [R14 · 四种情形总表](R14.md) · [附证 A · 两侧同时命中](R14-both.md) · [附证 B · 只在指定一侧命中一次](R14-single.md)
@@ -207,6 +217,8 @@ R35 的短弧条件等价于下述单边条件。在固定区间中，取同一�
 
 [SquareShift.lean](SquareShift.lean) 核验 R48 第 2 节的有限域局部置换及其在直积上的组合，共四条定理。中国剩余定理的整数同构、素数估计与配对论证未在此文件中形式化。
 
+[ReflectionSieve.lean](ReflectionSieve.lean) 核验 R50 的十条有限推论，包括有序分拆损失、反射筛平方权的转移和本原特征系数的投影恒等式。解析误差估计与平台的总容量命题未在此文件中形式化。
+
 在安装了 Elan 与 Git 的环境中，从仓库根目录运行以下命令。首次获取依赖需要网络和足够的磁盘空间。
 
 ```sh
@@ -221,8 +233,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 g
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/OverlapChecks.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ShiftObstruction.lean
 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/SquareShift.lean
+lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 goldbach/ReflectionSieve.lean
 ```
 
-十份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
+十一份文件末尾的 `#print axioms` 会逐项打印依赖。请在正文中另行核对素数定理、筛法估计及取极限的步骤。
 
 [返回主页](https://github.com/Ununi1)
