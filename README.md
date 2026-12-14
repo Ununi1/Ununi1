@@ -20,6 +20,7 @@
 
 | 研究笔记 | 主要问题 |
 | --- | --- |
+| [R62 · 同一个素数，同一个距离](https://github.com/Ununi1/Ununi1/blob/main/goldbach/R62.md) | 两侧能共用首素数，为什么仍然推不出中心有解？ |
 | [R60 · 短窗口中的多数下界](https://github.com/Ununi1/Ununi1/blob/main/goldbach/R60.md) | 两个不同的中心能否共用同一个步号？ |
 | [R54 · 双向偏移](https://github.com/Ununi1/Ununi1/blob/main/goldbach/R54.md) | 同一个偶数两侧的共同位移能有多小？ |
 | [R07 · 固定正常数为什么不够](https://github.com/Ununi1/Ununi1/blob/main/goldbach/R07.md) | 给定素数差，较小的素数能有多小？ |
