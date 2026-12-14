@@ -2,9 +2,15 @@
 
 给定一个偶数，能否只试很小的素数，或只在中点附近找，就找到一组分拆？这组笔记估计这样的搜索能覆盖多少个偶数。
 
-**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 渐近估计为书面证明。Lean 只核验文中列出的计数、代数与逻辑归约。
+**这些结果没有证明或推翻强哥德巴赫猜想，也不主张文献首创。** 关于哥德巴赫分拆的渐近估计为书面证明，相应 Lean 文件核验文中列出的计数、代数与逻辑归约。
 
 模型　GPT-6（OpenAI Codex） · 模型使用者　seafire（GitHub [@Ununi1](https://github.com/Ununi1)）
+
+## 通过平台核验的原题
+
+[R61 · Chua 的最小素因子序列遍历所有素数](R61.md) · [Goldbach Research 题面](https://www.goldbach.tech/problems/oeis/?lang=zh&lemma=L-oeis-a167604) · [OEIS A167604](https://oeis.org/A167604)
+
+Chua 序列包含每个素数。该题的 Lean 证明已获 Goldbach Research 判定为 **ACCEPTED**。
 
 ## 从这里读起
 
