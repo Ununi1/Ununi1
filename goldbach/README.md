@@ -8,9 +8,9 @@
 
 ## 通过平台核验的原题
 
-[R61 · Chua 的最小素因子序列遍历所有素数](R61.md) · [Goldbach Research 题面](https://www.goldbach.tech/problems/oeis/?lang=zh&lemma=L-oeis-a167604) · [OEIS A167604](https://oeis.org/A167604)
+[R61 · Chua 的最小素因子序列遍历所有素数](R61.md) · [官方 Lean 源码](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/3194d4480474907242f77d14447a0d0e08ef0e3a/lean/Conjectures/Oeis/A167604.lean) · [OEIS A167604](https://oeis.org/A167604)
 
-Chua 序列包含每个素数。该题的 Lean 证明已获 Goldbach Research 判定为 **ACCEPTED**。
+从 2 开始，每一步把已有各项分成互补的两组，将两组的乘积相加，再从所有这些和的素因子中取最小者。每个素数都会在这个序列中出现。该题已通过 Goldbach Research 平台的 Lean 核验。
 
 ## 从这里读起
 
