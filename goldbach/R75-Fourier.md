@@ -56,7 +56,7 @@ W_d(\boldsymbol t)e(\alpha t_1\cdots t_l). \qquad (2)
 
 ## 3　小分母时所有层的主项精确相消
 
-因全部 $t_i$ 都超过 $h$，可逐一在模 $h$ 的既约类应用 [Siegel–Walfisz 定理](https://kskedlaya.org/ant/chap-errorbounds2.html)。某一个变量 $t_i$ 的其余变量乘积为 $b$ 时，其积分区间是 $[X^c,2Y/b]$ 的子区间。 $W_d e(\beta v)$ 在其中上确界及总变差为 $O(1+L^B)$，前者的导数用第 2 节的界，后者用 $|\beta|Y\le L^B$。故在每个既约类可将该变量的素数求和替换为 $dt_i/(\varphi(h)\log t_i)$ 的积分，误差为 $O_D(Y/(bL^D))$， $D$ 任意。其余各变量无论仍在求和或已改为积分， $1/b$ 只付对数幂。余类组合至多 $L^{BK}$ 种。取 $D$ 足够大后总误差为 $O_A(YL^{-A})$。
+因全部 $t_i$ 都超过 $h$，可逐一在模 $h$ 的既约类应用 [Siegel–Walfisz 定理](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/)。某一个变量 $t_i$ 的其余变量乘积为 $b$ 时，其积分区间是 $[X^c,2Y/b]$ 的子区间。 $W_d e(\beta v)$ 在其中上确界及总变差为 $O(1+L^B)$，前者的导数用第 2 节的界，后者用 $|\beta|Y\le L^B$。故在每个既约类可将该变量的素数求和替换为 $dt_i/(\varphi(h)\log t_i)$ 的积分，误差为 $O_D(Y/(bL^D))$， $D$ 任意。其余各变量无论仍在求和或已改为积分， $1/b$ 只付对数幂。余类组合至多 $L^{BK}$ 种。取 $D$ 足够大后总误差为 $O_A(YL^{-A})$。
 
 模 $h$ 的独立均匀既约类之积仍为均匀既约类，所以 $e(av/h)$ 的平均值为
 
