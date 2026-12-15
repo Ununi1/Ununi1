@@ -102,7 +102,7 @@ C\sum_{\substack{d\mid W,\ \omega(d)\le K\\d\mid n}}\mu(d)
 
 取 $M$ 充分大，允许依赖 $A$。若无既约分数 $a/q$ 满足 $q\le(\log Y)^M$ 且 $`\|\alpha-a/q\|\le(\log Y)^M/Y`$，最近项也由系数界或几何和界给出所需节省。素数侧用 [Tao 讲义第 8 讲命题 18](https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/) 的逆向判据，取 $\delta=(\log Y)^{-A-1}$，先依此增大 $M$，去掉素数幂的代价 $O(\sqrt Y\log^2 Y)$。
 
-若存在上述分数，令 $\beta=\alpha-a/q$ 取最近代表。粗数侧主项为 $\mu(q)/\varphi(q)$ 乘该子区间的 $\sum_n\mathrm e(\beta n)$，非平方自由时所有实际出现的分数都与 $a/q$ 相隔至少 $1/(qR)$。素数侧用 [Siegel–Walfisz 定理](https://web.williams.edu/Mathematics/sjmiller/public_html/BrownClasses/1/circlemethod.pdf#page=16)，按模 $q$ 各既约类分部求和。误差损失至多 $O(q(1+Y|\beta|))$ 倍，可预留任意多对数幂。各类主项相加用 $\sum_{(b,q)=1}\mathrm e(ab/q)=\mu(q)$，积分换作整数和只损失 $O(1+Y|\beta|)$，得到相同主项。最后对 (4) 的分母倒数分部求和，加上第 2 节的实际偏差，按二倍区间求和即得 (1)。
+若存在上述分数，令 $\beta=\alpha-a/q$ 取最近代表。粗数侧主项为 $\mu(q)/\varphi(q)$ 乘该子区间的 $\sum_n\mathrm e(\beta n)$，非平方自由时所有实际出现的分数都与 $a/q$ 相隔至少 $1/(qR)$。素数侧用 [Siegel–Walfisz 定理](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/)，按模 $q$ 各既约类分部求和。误差损失至多 $O(q(1+Y|\beta|))$ 倍，可预留任意多对数幂。各类主项相加用 $\sum_{(b,q)=1}\mathrm e(ab/q)=\mu(q)$，积分换作整数和只损失 $O(1+Y|\beta|)$，得到相同主项。最后对 (4) 的分母倒数分部求和，加上第 2 节的实际偏差，按二倍区间求和即得 (1)。
 
 ## 4　两点上筛
 
